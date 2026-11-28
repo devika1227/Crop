@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25408" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Dow-Ys-5XQ">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25407"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="ITi-sc-P7J">
+            <objects>
+                <viewController id="Dow-Ys-5XQ" customClass="ViewController" customModule="Crop" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="dhA-ga-k9K">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vRe-UR-sKt" customClass="ImageCropView" customModule="Crop" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="59" width="393" height="759"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </view>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="QQv-5O-95r">
+                                <rect key="frame" x="333" y="69" width="50" height="50"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="QQv-5O-95r" secondAttribute="height" multiplier="1:1" id="AC0-fp-7IX"/>
+                                    <constraint firstAttribute="width" constant="50" id="KmI-FM-IeA"/>
+                                </constraints>
+                                <color key="tintColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="checkmark" catalog="system"/>
+                                <connections>
+                                    <action selector="okButtonAction:" destination="Dow-Ys-5XQ" eventType="touchUpInside" id="vft-ox-9DL"/>
+                                </connections>
+                            </button>
+                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" alignment="top" translatesAutoresizingMaskIntoConstraints="NO" id="NCF-ny-anf">
+                                <rect key="frame" x="0.0" y="763.33333333333337" width="393" height="54.666666666666629"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" highlighted="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="HwT-z5-4wL">
+                                        <rect key="frame" x="0.0" y="0.0" width="98.333333333333329" height="54.666666666666664"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" image="viewfinder" catalog="system" imagePlacement="top" title="Max" imagePadding="0.0">
+                                            <preferredSymbolConfiguration key="preferredSymbolConfigurationForImage"/>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="ratioButtonActions:" destination="Dow-Ys-5XQ" eventType="touchUpInside" id="nCc-r1-q4E"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" tag="1" contentMode="scaleToFill" highlighted="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="D9h-Wa-rEv">
+                                        <rect key="frame" x="98.333333333333343" y="0.0" width="98.333333333333343" height="54.666666666666664"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" image="square" catalog="system" imagePlacement="top" title="1:1"/>
+                                        <connections>
+                                            <action selector="ratioButtonActions:" destination="Dow-Ys-5XQ" eventType="touchUpInside" id="tpe-v8-VEe"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" tag="2" contentMode="scaleToFill" highlighted="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="I4S-o4-Q1S">
+                                        <rect key="frame" x="196.66666666666666" y="0.0" width="97.999999999999972" height="54.666666666666664"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" image="rectangle.portrait" catalog="system" imagePlacement="top" title="3/4"/>
+                                        <connections>
+                                            <action selector="ratioButtonActions:" destination="Dow-Ys-5XQ" eventType="touchUpInside" id="E2K-UV-JXo"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" tag="3" contentMode="scaleToFill" highlighted="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Yd3-x6-xxC">
+                                        <rect key="frame" x="294.66666666666669" y="0.0" width="98.333333333333314" height="54.666666666666664"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="plain" image="rectangle" catalog="system" imagePlacement="top" title="4/3"/>
+                                        <connections>
+                                            <action selector="ratioButtonActions:" destination="Dow-Ys-5XQ" eventType="touchUpInside" id="QHd-B1-vlj"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="ucJ-rL-5Wd"/>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="ucJ-rL-5Wd" firstAttribute="bottom" secondItem="NCF-ny-anf" secondAttribute="bottom" id="2P5-b7-e1x"/>
+                            <constraint firstItem="QQv-5O-95r" firstAttribute="top" secondItem="ucJ-rL-5Wd" secondAttribute="top" constant="10" id="633-2t-ZQ6"/>
+                            <constraint firstItem="vRe-UR-sKt" firstAttribute="centerX" secondItem="ucJ-rL-5Wd" secondAttribute="centerX" id="Ckd-0X-fFW"/>
+                            <constraint firstItem="vRe-UR-sKt" firstAttribute="height" secondItem="ucJ-rL-5Wd" secondAttribute="height" id="Ua5-X3-YQx"/>
+                            <constraint firstItem="vRe-UR-sKt" firstAttribute="centerY" secondItem="ucJ-rL-5Wd" secondAttribute="centerY" id="aDu-oZ-Msd"/>
+                            <constraint firstItem="vRe-UR-sKt" firstAttribute="width" secondItem="ucJ-rL-5Wd" secondAttribute="width" id="mtV-df-PFq"/>
+                            <constraint firstItem="ucJ-rL-5Wd" firstAttribute="trailing" secondItem="NCF-ny-anf" secondAttribute="trailing" id="sHL-kv-uOw"/>
+                            <constraint firstItem="ucJ-rL-5Wd" firstAttribute="trailing" secondItem="QQv-5O-95r" secondAttribute="trailing" constant="10" id="sm4-Em-TSz"/>
+                            <constraint firstItem="NCF-ny-anf" firstAttribute="leading" secondItem="ucJ-rL-5Wd" secondAttribute="leading" id="zai-8z-NTK"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="constraintEqualHeight" destination="Ua5-X3-YQx" id="Mn9-6d-3wo"/>
+                        <outlet property="constraintEqualWidth" destination="mtV-df-PFq" id="1ey-l6-mYh"/>
+                        <outlet property="imageCropView" destination="vRe-UR-sKt" id="ehS-in-S6H"/>
+                        <outlet property="maxButton" destination="HwT-z5-4wL" id="Hmf-Sv-z0G"/>
+                        <outlet property="okButton" destination="QQv-5O-95r" id="ztx-qZ-qrJ"/>
+                        <outlet property="rect11Button" destination="D9h-Wa-rEv" id="hdR-tJ-UT2"/>
+                        <outlet property="rect34Button" destination="I4S-o4-Q1S" id="3vy-ed-J3R"/>
+                        <outlet property="rect43Button" destination="Yd3-x6-xxC" id="5XQ-cK-Nmg"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="p6N-tM-dxI" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="5663.3587786259541" y="16.901408450704228"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="checkmark" catalog="system" width="128" height="118"/>
+        <image name="rectangle" catalog="system" width="128" height="97"/>
+        <image name="rectangle.portrait" catalog="system" width="111" height="128"/>
+        <image name="square" catalog="system" width="128" height="119"/>
+        <image name="viewfinder" catalog="system" width="128" height="119"/>
+    </resources>
+</document>
